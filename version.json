@@ -1,8 +1,8 @@
 {
- "version": 2,
- "name": "베타 0.2",
+ "version": 3,
+ "name": "베타 0.3",
  "base": 1,
- "size": 769040,
- "sha256": "2adc5351935e6c30e2bae9dd3bd4f6bbf66b6bf00b104f9336b6cc7077e807b9",
- "notes": "레벨과 숙련도가 눈에 잘 띄게 바뀌었어요.\n모든 스킬 아이콘에 테두리가 생겼어요."
+ "size": 111408,
+ "sha256": "ae4a174d26bf5b3ab61821beffaaff4014995e147ff0069a4d93398e7cc9ecba",
+ "notes": "게임을 종료할 때 창이 멈추던 문제를 고쳤어요."
 }
